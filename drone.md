@@ -81,7 +81,7 @@ Ni-MH (Nmh) 니켈메탈수소, LP, NZ
 
 받음각(영각) 이 커지면 양력이 커지고 항력은 감소한다. 받양커항감
 
-11. ![](./images/media/image1.jpeg)
+11. ![](./images/media/image1.jpeg) \
 취부각 (붙임각)
 
 날개의 시위선(익현선)과 로터의 회전면이 이루는 각
