@@ -227,7 +227,7 @@
 비행기 수직 축 중심으로 좌우 회전 운동 : yawing
 ```
 3
-![yawing](yaw.jpg)
+![yawing](images/yaw.jpg)
 ![yaw](http://www.mobilerobot.co.kr/g5/qpass102/upfile/qpass288_5)
 
 ```
@@ -283,7 +283,7 @@
 ```
 
 2
-![stall](stall.jpg)
+![stall](images/stall.jpg)
 
 ```
 
@@ -342,7 +342,7 @@
 ```
 
 2
-![flight](flight.jpg)
+![flight](images/flight.jpg)
 
 
 ```
@@ -495,7 +495,7 @@
 지면효과(Ground Effect) : 지표면 근처에서 비행 중인 항공기에 지표면의 간섭이 생기는 현상.
 
 ```
-![ige](ige.jpg)
+![ige](images/ige.jpg)
 
 ```
 
