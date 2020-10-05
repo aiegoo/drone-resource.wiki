@@ -550,7 +550,7 @@
 
 ```
 3
-![aoa](images/aoa.jpg)
+![aoa](images/AOA.jpg)
 
 ```
 
