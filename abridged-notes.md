@@ -654,5 +654,5 @@
 - 유효 피치 : 프로펠러가 한바퀴 회전할 때 실제 전진하는 거리
 ```
 2
-![pitch[(images/pitch.jpg)
+![pitch](images/pitch.jpg)
 
