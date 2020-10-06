@@ -582,7 +582,7 @@ p:밀도
 
 3
 
-![bernui](images/beruni.jpg)
+![bernui](images/bernui.jpg)
 
 ```
 
