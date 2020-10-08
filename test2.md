@@ -110,3 +110,4 @@
 ```
 3
 
+![penatly](images/penalty.jpg)
