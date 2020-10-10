@@ -1250,3 +1250,4 @@ p:밀도
 3
 
 ![penatly](images/penalty.jpg)
+![correction](../wiki/correction.jpg)
