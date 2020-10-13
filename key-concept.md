@@ -53,6 +53,11 @@
 
 
 ## Bernui Pt Pd Ps
+![altimeter](uploads/altimeter.jpg)
+![static](uploads/pitot_static_system.jpg)
+![VSI](uploads/vsi.jpg)
+![ASI operation](uploads/ASI-operation.png)
+
 ![Pt](uploads/9d5c68d7a2ccdceb033b8cd38fce65d2/Pt.jpg)
 
 ## 추력 원리
