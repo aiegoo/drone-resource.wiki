@@ -429,7 +429,7 @@ CG(center of gravity) : 무게 중심
 정압은 유체속에 잠겨있는 한 지점에서 상,하,좌,우 방향에 관계없이 일정하게 압력이 작용.
 ```
 1
-
+![pt](pt.j![Pt](uploads/9d5c68d7a2ccdceb033b8cd38fce65d2/Pt.jpg)pg)
 <hr>
 
 ```
