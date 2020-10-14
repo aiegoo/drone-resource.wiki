@@ -59,9 +59,12 @@
 > Aneroid wafer는 주변 기압의 변화에 따라 팽창/수축하는데, 만약 비행기가 높이 상승을 하게되면 대기압이 낮아지고 이것은 Static port와 직접연결된 계기안의 대기압도 동일하게 낮아져서 Aneroid wafer는 팽창하고, 만약 비행기가 낮게 비행을 한다면 상대적으로 대기압이 높아지고, 계기안의 대기압도 높아서 Aneroid wafer는 수축하게 됩니다. 이것이  indicator랑 기계적으로 연결되어 고도를 표시하게 되는겁니다.
 
 ![static](uploads/pitot_static_system.jpg)
+*pitot / static hole diagram --altimeter, speedometer, elevator(vsi)
 <hr>
 ![VSI](uploads/vsi.jpg)
+
 ### VSI
+
 > VSI는 비행기가 상승하거나 하강하게되는 속도를 알려주는 계기입니다. 예를 들어 500ft/m이라면 1분동안 500ft를 상승하는 속도라는 거죠~ㅋ
 
 >그림에 보면 Diaphragm는 static port랑 직접 연결이 되어있고, 주변은 Calibrated leak이라는 것으로 static port랑 연결이 되어 있습니다. 해서 Diaphragm는 비행기가 상승하면 상승하고 있는 고도의 대기압을 동일하게 유지하고, 하강하면 하강하고 있는 위치의 대기압을 그대로 맞춰 유지하게 됩니다. 하지만 Calibrated leak과 연결된 Diaphragm의 주변은 대기압을 맞추기하지만 구멍이 너~~~~~~ 무 작아서 느리게 맞춰진다고 생각하지면 됩니다. 해서 비행기가 상승하게되면 Diaphragm는 상승 고도에 맞는 대기압이지만, 주변기압은 상승하기전 cruise때 대기압이랑 크게 차이가 나지 않게 되어 둘간의 압력차가 생기게 되는거죠~ 이 차이를 기계적으로 indicator에 연결하여 보여주는것이 VSI입니다. 둘이 차이가 나더라도 고도를 바꾸고 다시 Cruise flight을하게되면 압력차가 같아지면 indicator는 '0'을 표시하겠죠.
@@ -73,6 +76,7 @@
 > 비행기가 앞으로 비행하게되면, pitot tube hole을따라서 ram air가 airspeed indicator안에 Diaphragm안으로 들어가게되면서 이 압력에 의해 Diaphragm이 팽창하게 되고, 이 팽창되는 양을 Mechanically indicator와 연결되어 airspeed를 보여줍니다. 속도가 빨라지면 들어오는공기압이 커져서 속도가 빠른것으로 표시가 되고 느리면 압력이 낮아져 속도가 느린것으로 표시가 됩니다. 
 
 ![Pt](uploads/9d5c68d7a2ccdceb033b8cd38fce65d2/Pt.jpg)
+![beruni](images/bernui.jpg)
 
 ## 추력 원리
 - 방법 
